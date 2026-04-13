@@ -1,12 +1,10 @@
-let valor;
-valor = Number (prompt("Insira o valor da compra"));
-if (valor >= 150) {
-    let desc;
-    desc = Number (valor * 0.98);
-    alert("Você recebeu 2% de desconto, com isso, o valor final foi " + desc)
+let altura;
+altura = Number (prompt("Insira a sua altura em metros"));
+if (altura >= 1.4) {
+    
+    alert("Pode entrar no brinquedo")
 }
 else {
-    let cash;
-    cash = Number (valor * 0.02);
-    alert ("O valor da compra é " +valor + " e você recebeu um desconto de " +cash)
+    
+    alert ("Altura insuficiente")
 }
