@@ -4,24 +4,27 @@
         <attribute name="name" value="flow"/>
         <attribute name="authors" value="I1HSA"/>
         <attribute name="about" value=""/>
-        <attribute name="saved" value="2026-04-13 02:55:36 "/>
+        <attribute name="saved" value="2026-04-13 03:00:27 "/>
         <attribute name="created" value="STFIU0E7RUNGUDUxMk4xMjYyODM5OzIwMjYtMDQtMTM7IjEyOjU3OjI3ICI7MjQyMg=="/>
         <attribute name="edited" value="STFIU0E7RUNGUDUxMk4xMjYyODM5OzIwMjYtMDQtMTM7IjAxOjAxOjEyICI7MTtJMUhTQTtFQ0ZQNTEyTjEyNjI4Mzk7MjAyNi0wNC0xMzsiMDg6MzQ6MzMgIjtjYXNoYmFjay5mcHJnOzYzNDE="/>
         <attribute name="edited" value="STFIU0E7RUNGUDUxMk4xMjYyODM5OzIwMjYtMDQtMTM7IjAyOjU1OjMyICI7MTtJMUhTQTtFQ0ZQNTEyTjEyNjI4Mzk7MjAyNi0wNC0xMzsiMDk6MTM6MjggIjtBbHR1cmEuZnByZzs2MTU2"/>
-        <attribute name="edited" value="STFIU0E7RUNGUDUxMk4xMjYyODM5OzIwMjYtMDQtMTM7IjAyOjU1OjM2ICI7MjsyNTI4"/>
+        <attribute name="edited" value="STFIU0E7RUNGUDUxMk4xMjYyODM5OzIwMjYtMDQtMTM7IjAzOjAwOjExICI7MTtJMUhTQTtFQ0ZQNTEyTjEyNjI4Mzk7MjAyNi0wNC0xMzsiMDk6MjE6MDMgIjtzZW5oYS5mcHJnOzYwNDY="/>
+        <attribute name="edited" value="STFIU0E7RUNGUDUxMk4xMjYyODM5OzIwMjYtMDQtMTM7IjAzOjAwOjI3ICI7MzsyNTIw"/>
     </attributes>
     <function name="Main" type="None" variable="">
         <parameters/>
         <body>
-            <declare name="altura" type="Integer" array="False" size=""/>
-            <output expression="&quot;Digite sua altura em metros&quot;" newline="True"/>
-            <input variable="altura"/>
-            <if expression="altura &lt;= 1.4">
+            <declare name="senha1, senha2" type="String" array="False" size=""/>
+            <output expression="&quot;Crie uma senha&quot;" newline="True"/>
+            <input variable="senha1"/>
+            <output expression="&quot;Confirme sua senha&quot;" newline="True"/>
+            <input variable="senha2"/>
+            <if expression="senha1 = senha2">
                 <then>
-                    <output expression="&quot;Pode entrar no brinquedo&quot;" newline="True"/>
+                    <output expression="&quot;Acesso permitido.&quot;" newline="True"/>
                 </then>
                 <else>
-                    <output expression="&quot;Altura insuficiente&quot;" newline="True"/>
+                    <output expression="&quot;Senha incorreta.&quot;" newline="True"/>
                 </else>
             </if>
         </body>
